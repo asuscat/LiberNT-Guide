@@ -27,3 +27,4 @@ PRO TIP: use lntget install and lntget upgrade to find and download and upgrade 
 PRO TIP #2: go into settings, then mouse, then disable "enchance pointer precision" and turn down your sensativity to something like 8
 PRO TIP #3: IF YOU WANT A UNINSTALLER, GEEK UNINSTALLER WORKS ON LIBERNT AS OF RIGHT NOW!!! DOWNLOAD IT OFFICIALLY FROM HERE!!! https://geekuninstaller.com/download
 PRO TIP #4: use -novid in steam options so games will load way faster without lag, and wont freeze
+PRO TIP #5: in order to manage what executes opon logon, download autoruns from https://learn.microsoft.com/en-us/sysinternals/downloads/autoruns and go to the login/logon tab!
